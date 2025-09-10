@@ -1,3 +1,76 @@
 {
-  "placeholderImages": []
+  "PlaceHolderImages": [
+    {
+      "id": "hero",
+      "description": "A lush, green field under a bright sky, representing modern agriculture.",
+      "imageUrl": "https://picsum.photos/seed/hero/1920/1080",
+      "imageHint": "lush farm"
+    },
+    {
+      "id": "compost",
+      "description": "A pile of rich, dark compost.",
+      "imageUrl": "https://picsum.photos/seed/compost/600/400",
+      "imageHint": "rich compost"
+    },
+    {
+      "id": "spawn",
+      "description": "Mushroom spawn in a container.",
+      "imageUrl": "https://picsum.photos/seed/spawn/600/400",
+      "imageHint": "mushroom spawn"
+    },
+    {
+      "id": "canned-mushroom",
+      "description": "A can of preserved mushrooms.",
+      "imageUrl": "https://picsum.photos/seed/canned-mushroom/600/400",
+      "imageHint": "canned mushrooms"
+    },
+    {
+      "id": "beej-seeds",
+      "description": "A variety of seeds in small bowls.",
+      "imageUrl": "https://picsum.photos/seed/seeds/600/400",
+      "imageHint": "various seeds"
+    },
+    {
+      "id": "organic-compost",
+      "description": "Bag of organic compost with vegetables growing.",
+      "imageUrl": "https://picsum.photos/seed/organic-compost/600/400",
+      "imageHint": "organic compost"
+    },
+    {
+      "id": "machinery",
+      "description": "A modern tractor in a field.",
+      "imageUrl": "https://picsum.photos/seed/machinery/800/600",
+      "imageHint": "farm tractor"
+    },
+    {
+      "id": "consultancy",
+      "description": "An agricultural consultant talking to a farmer in a field.",
+      "imageUrl": "https://picsum.photos/seed/consultancy/800/600",
+      "imageHint": "agricultural consultation"
+    },
+    {
+      "id": "agri-tech",
+      "description": "A drone flying over a farm field.",
+      "imageUrl": "https://picsum.photos/seed/agri-tech/800/600",
+      "imageHint": "agriculture drone"
+    },
+    {
+      "id": "training",
+      "description": "A group of farmers in a training session or workshop.",
+      "imageUrl": "https://picsum.photos/seed/training/800/600",
+      "imageHint": "farmer workshop"
+    },
+    {
+      "id": "founder",
+      "description": "A professional and friendly portrait of the company founder.",
+      "imageUrl": "https://picsum.photos/seed/founder/400/400",
+      "imageHint": "company founder"
+    },
+    {
+      "id": "about-us",
+      "description": "A team of agricultural professionals working together.",
+      "imageUrl": "https://picsum.photos/seed/about-us/1200/800",
+      "imageHint": "agriculture team"
+    }
+  ]
 }
