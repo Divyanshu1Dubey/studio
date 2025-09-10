@@ -3,8 +3,8 @@ import { Mail } from "lucide-react";
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Contact Us | AgriAssist',
-  description: 'Get in touch with the AgriAssist team for inquiries, support, or partnership opportunities.',
+  title: 'Contact Us | SS TechFarming',
+  description: 'Get in touch with the SS TechFarming team for inquiries, support, or partnership opportunities.',
 };
 
 export default function ContactPage() {
@@ -12,8 +12,8 @@ export default function ContactPage() {
     <div className="bg-background">
       <div className="container mx-auto px-4 py-16">
         <div className="text-center max-w-2xl mx-auto">
-          <div className="inline-flex items-center justify-center p-3 bg-accent/20 rounded-full mb-4">
-            <Mail className="h-10 w-10 text-accent" />
+          <div className="inline-flex items-center justify-center p-3 bg-primary/20 rounded-full mb-4">
+            <Mail className="h-10 w-10 text-primary" />
           </div>
           <h1 className="text-4xl md:text-5xl font-bold font-headline">
             Get In Touch

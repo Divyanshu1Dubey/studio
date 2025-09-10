@@ -11,7 +11,7 @@ import {
 } from '@/components/ui/dialog';
 import { Button } from './ui/button';
 
-const LANGUAGE_KEY = 'agriassist_language';
+const LANGUAGE_KEY = 'sstech_language';
 
 export default function LanguageSelector() {
   const [isOpen, setIsOpen] = useState(false);

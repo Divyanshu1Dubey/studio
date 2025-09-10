@@ -5,8 +5,8 @@ import Image from "next/image";
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'About Us | AgriAssist',
-  description: 'Learn about AgriAssist\'s mission, vision, and the team dedicated to revolutionizing agriculture.',
+  title: 'About Us | SS TechFarming',
+  description: 'Learn about SS TechFarming\'s mission, vision, and the team dedicated to revolutionizing agriculture.',
 };
 
 export default function AboutPage() {
@@ -21,7 +21,7 @@ export default function AboutPage() {
             Pioneering the Future of Sustainable Agriculture
           </h1>
           <p className="mt-4 text-lg text-muted-foreground">
-            AgriAssist was founded on the belief that technology and tradition can work hand-in-hand to create a more prosperous and sustainable future for farmers everywhere.
+            SS TechFarming was founded on the belief that technology and tradition can work hand-in-hand to create a more prosperous and sustainable future for farmers everywhere.
           </p>
         </div>
 
@@ -41,13 +41,13 @@ export default function AboutPage() {
             <div>
                 <h2 className="text-3xl font-bold font-headline">Our Story</h2>
                 <p className="mt-4 text-muted-foreground leading-relaxed">
-                    Born from a passion for agriculture and a vision for innovation, AgriAssist started as a small initiative to help local farmers. We saw the challenges they faced—from unpredictable weather to outdated techniques—and knew that technology could provide powerful solutions. Today, we've grown into a trusted partner for farms of all sizes, offering a comprehensive suite of products and services that blend deep-rooted agricultural knowledge with cutting-edge technology.
+                    Born from a passion for agriculture and a vision for innovation, SS TechFarming started as a small initiative to help local farmers. We saw the challenges they faced—from unpredictable weather to outdated techniques—and knew that technology could provide powerful solutions. Today, we've grown into a trusted partner for farms of all sizes, offering a comprehensive suite of products and services that blend deep-rooted agricultural knowledge with cutting-edge technology.
                 </p>
             </div>
             <div className="space-y-8">
                 <Card>
                     <CardContent className="p-6 flex items-start gap-4">
-                        <Target className="h-10 w-10 text-accent mt-1 flex-shrink-0" />
+                        <Target className="h-10 w-10 text-primary mt-1 flex-shrink-0" />
                         <div>
                             <h3 className="text-xl font-bold">Our Mission</h3>
                             <p className="mt-2 text-muted-foreground">
@@ -58,7 +58,7 @@ export default function AboutPage() {
                 </Card>
                  <Card>
                     <CardContent className="p-6 flex items-start gap-4">
-                        <Eye className="h-10 w-10 text-accent mt-1 flex-shrink-0" />
+                        <Eye className="h-10 w-10 text-primary mt-1 flex-shrink-0" />
                         <div>
                             <h3 className="text-xl font-bold">Our Vision</h3>
                             <p className="mt-2 text-muted-foreground">
@@ -79,7 +79,7 @@ export default function AboutPage() {
                             alt={founderImage.description}
                             width={200}
                             height={200}
-                            className="rounded-full object-cover aspect-square border-4 border-accent"
+                            className="rounded-full object-cover aspect-square border-4 border-primary"
                             data-ai-hint={founderImage.imageHint}
                         />
                     )}
@@ -87,7 +87,7 @@ export default function AboutPage() {
                 <div className="md:col-span-2 text-center md:text-left">
                     <h2 className="text-3xl font-bold font-headline">Meet Our Founder</h2>
                     <p className="mt-4 text-muted-foreground leading-relaxed">
-                        Our founder, a visionary with deep roots in farming and a passion for technology, established AgriAssist to bridge the gap between traditional agriculture and modern innovation. With years of hands-on experience and a drive to solve real-world problems, they lead our team with a commitment to integrity, excellence, and the success of our farming community.
+                        Our founder, a visionary with deep roots in farming and a passion for technology, established SS TechFarming to bridge the gap between traditional agriculture and modern innovation. With years of hands-on experience and a drive to solve real-world problems, they lead our team with a commitment to integrity, excellence, and the success of our farming community.
                     </p>
                 </div>
             </div>

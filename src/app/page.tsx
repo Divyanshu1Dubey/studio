@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { products, services } from "@/lib/data";
 import { PlaceHolderImages } from "@/lib/placeholder-images.json";
-import { ArrowRight, BrainCircuit, Leaf, Tractor, Users } from "lucide-react";
+import { ArrowRight, BrainCircuit } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -14,7 +14,7 @@ export default function Home() {
   return (
     <div className="flex flex-col">
       {/* Hero Section */}
-      <section className="relative w-full h-[60vh] md:h-[70vh] text-white">
+      <section className="relative w-full h-[70vh] md:h-[80vh] text-white">
         {heroImage && (
              <Image
                 src={heroImage.imageUrl}
@@ -25,100 +25,102 @@ export default function Home() {
                 data-ai-hint={heroImage.imageHint}
             />
         )}
-        <div className="absolute inset-0 bg-black/50" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-black/30" />
         <div className="relative container mx-auto flex flex-col items-center justify-center h-full text-center px-4">
-          <h1 className="text-4xl md:text-6xl font-headline font-bold !text-white drop-shadow-lg">
-            Cultivating the Future of Agriculture
+          <h1 className="text-5xl md:text-7xl font-headline font-bold !text-white drop-shadow-2xl animate-fade-in-down">
+            The Future of Farming is Here.
           </h1>
-          <p className="mt-4 max-w-2xl text-lg md:text-xl !text-gray-200 drop-shadow-md">
-            AgriAssist provides innovative products and cutting-edge tech solutions to empower farmers and grow a sustainable future.
+          <p className="mt-6 max-w-3xl text-xl md:text-2xl !text-gray-200 drop-shadow-xl animate-fade-in-up">
+            SS TechFarming delivers revolutionary solutions and AI-driven insights to elevate your farm's potential. It's not just farming, it's farming smarter.
           </p>
-          <div className="mt-8 flex flex-wrap justify-center gap-4">
-            <Button asChild size="lg" className="font-bold">
-              <Link href="/products">Explore Products</Link>
+          <div className="mt-10 flex flex-wrap justify-center gap-4">
+            <Button asChild size="lg" className="font-bold text-lg px-8 py-6">
+              <Link href="/products">Explore Our Products</Link>
             </Button>
-            <Button asChild size="lg" variant="secondary">
-              <Link href="/services">Discover Services</Link>
+            <Button asChild size="lg" variant="secondary" className="font-bold text-lg px-8 py-6">
+              <Link href="/services">Discover Our Services</Link>
             </Button>
           </div>
         </div>
       </section>
 
       {/* Featured Products Section */}
-      <section className="py-16 md:py-24 bg-background">
+      <section className="py-20 md:py-28 bg-background">
         <div className="container mx-auto px-4 text-center">
-          <h2 className="text-3xl md:text-4xl font-headline font-bold">Our Products</h2>
-          <p className="mt-2 text-muted-foreground max-w-2xl mx-auto">
-            From high-quality compost to premium seeds, we offer everything you need for a successful harvest.
+          <h2 className="text-4xl md:text-5xl font-headline font-bold">Innovative Products for Modern Agriculture</h2>
+          <p className="mt-4 text-muted-foreground text-lg max-w-3xl mx-auto">
+            Engineered for growth and sustainability, our products provide the foundation for a thriving harvest.
           </p>
-          <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {featuredProducts.map((product) => {
               const image = PlaceHolderImages.find(p => p.id === product.imageId);
               return (
-                <Card key={product.id} className="text-left overflow-hidden transform hover:-translate-y-2 transition-transform duration-300 ease-in-out shadow-lg hover:shadow-xl">
+                <Card key={product.id} className="text-left overflow-hidden transform hover:-translate-y-2 transition-transform duration-300 ease-in-out shadow-lg hover:shadow-2xl group">
                   {image && (
-                     <Image
-                        src={image.imageUrl}
-                        alt={product.name}
-                        width={600}
-                        height={400}
-                        className="w-full h-48 object-cover"
-                        data-ai-hint={image.imageHint}
-                    />
+                     <div className="overflow-hidden">
+                        <Image
+                            src={image.imageUrl}
+                            alt={product.name}
+                            width={600}
+                            height={400}
+                            className="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-500 ease-in-out"
+                            data-ai-hint={image.imageHint}
+                        />
+                     </div>
                   )}
                   <CardHeader>
-                    <CardTitle>{product.name}</CardTitle>
+                    <CardTitle className="text-2xl">{product.name}</CardTitle>
                   </CardHeader>
                   <CardContent>
-                    <p className="text-muted-foreground">{product.description}</p>
+                    <p className="text-muted-foreground text-base">{product.description}</p>
                   </CardContent>
                 </Card>
               );
             })}
           </div>
-          <Button asChild className="mt-12 font-bold" size="lg">
+          <Button asChild className="mt-16 font-bold text-lg" size="lg">
             <Link href="/products">View All Products <ArrowRight className="ml-2" /></Link>
           </Button>
         </div>
       </section>
       
       {/* Services Section */}
-      <section className="py-16 md:py-24 bg-card">
+      <section className="py-20 md:py-28 bg-card">
         <div className="container mx-auto px-4 text-center">
-            <h2 className="text-3xl md:text-4xl font-headline font-bold">Empowering Your Farm</h2>
-            <p className="mt-2 text-muted-foreground max-w-2xl mx-auto">
-                Our expert services are designed to modernize your operations and maximize your yield.
+            <h2 className="text-4xl md:text-5xl font-headline font-bold">Services That Power Your Success</h2>
+            <p className="mt-4 text-muted-foreground text-lg max-w-3xl mx-auto">
+                We blend agronomic expertise with technological innovation to bring you services that drive efficiency and yield.
             </p>
-            <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div className="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
                 {featuredServices.map(service => (
-                    <div key={service.id} className="flex flex-col items-center">
-                        <div className="p-4 bg-accent/20 rounded-full">
-                            <service.icon className="h-10 w-10 text-accent" />
+                    <div key={service.id} className="flex flex-col items-center p-6 rounded-lg transition-all hover:bg-background">
+                        <div className="p-5 bg-primary/10 rounded-full">
+                            <service.icon className="h-12 w-12 text-primary" />
                         </div>
-                        <h3 className="mt-4 text-xl font-bold font-headline">{service.name}</h3>
-                        <p className="mt-2 text-muted-foreground">{service.description}</p>
+                        <h3 className="mt-5 text-2xl font-bold font-headline">{service.name}</h3>
+                        <p className="mt-3 text-muted-foreground">{service.description}</p>
                     </div>
                 ))}
             </div>
-            <Button asChild className="mt-12 font-bold" size="lg">
+            <Button asChild className="mt-16 font-bold text-lg" size="lg">
               <Link href="/services">Learn More About Services <ArrowRight className="ml-2" /></Link>
             </Button>
         </div>
       </section>
 
       {/* AI Tool CTA Section */}
-      <section className="py-16 md:py-24 bg-background">
+      <section className="py-20 md:py-28 bg-background">
         <div className="container mx-auto px-4">
-            <Card className="bg-accent text-accent-foreground border-none shadow-xl">
+            <Card className="bg-accent text-accent-foreground border-none shadow-2xl overflow-hidden">
                 <div className="grid md:grid-cols-2 items-center">
-                    <div className="p-8 md:p-12">
-                        <h2 className="text-3xl md:text-4xl font-headline font-bold">Get Your Smart Crop Recommendation</h2>
-                        <p className="mt-4 text-lg">
-                            Leverage our AI-powered tool to discover the most suitable crops for your land based on location and soil data. Make data-driven decisions for a better yield.
+                    <div className="p-10 md:p-16">
+                        <h2 className="text-4xl md:text-5xl font-headline font-bold !text-white">Unlock Your Farm's Potential</h2>
+                        <p className="mt-6 text-xl !text-gray-200">
+                            Our AI-powered engine analyzes your unique farm data to provide precise crop recommendations. Stop guessing, start growing with data-driven confidence.
                         </p>
-                        <Button asChild size="lg" className="mt-6 bg-primary-foreground text-primary hover:bg-primary-foreground/90 font-bold">
+                        <Button asChild size="lg" className="mt-8 bg-primary-foreground text-primary hover:bg-primary-foreground/90 font-bold text-lg px-8 py-6">
                             <Link href="/recommendations">
-                                Get Started <BrainCircuit className="ml-2" />
+                                Get Your AI Recommendation <BrainCircuit className="ml-2" />
                             </Link>
                         </Button>
                     </div>
@@ -128,7 +130,7 @@ export default function Home() {
                             alt="AI Tool Illustration"
                             width={800}
                             height={600}
-                            className="object-cover h-full w-full rounded-r-lg"
+                            className="object-cover h-full w-full"
                             data-ai-hint="agriculture technology"
                         />
                     </div>

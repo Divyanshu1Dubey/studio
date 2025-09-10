@@ -7,8 +7,8 @@ import LanguageSelector from '@/components/LanguageSelector';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'AgriAssist - Your Partner in Modern Farming',
-  description: 'Innovative solutions in agriculture technology, from organic compost to AI-powered crop recommendations.',
+  title: 'SS TechFarming - Farm Smarter',
+  description: 'Revolutionizing agriculture with cutting-edge technology. Farm smarter with SS TechFarming.',
 };
 
 export default function RootLayout({

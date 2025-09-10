@@ -3,7 +3,7 @@ export default function Footer() {
     <footer className="border-t bg-card">
       <div className="container mx-auto py-6 px-4">
         <p className="text-center text-sm text-muted-foreground">
-          © {new Date().getFullYear()} AgriAssist. All rights reserved.
+          © {new Date().getFullYear()} SS TechFarming. All rights reserved.
         </p>
       </div>
     </footer>

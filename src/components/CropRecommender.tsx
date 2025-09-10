@@ -111,7 +111,7 @@ export default function CropRecommender() {
               <Card>
                 <CardHeader>
                   <CardTitle className="flex items-center gap-2">
-                    <Trees className="text-accent" /> Recommended Crops
+                    <Trees className="text-primary" /> Recommended Crops
                   </CardTitle>
                 </CardHeader>
                 <CardContent>
@@ -121,7 +121,7 @@ export default function CropRecommender() {
               <Card>
                 <CardHeader>
                   <CardTitle className="flex items-center gap-2">
-                    <Recycle className="text-accent" /> Farming Practices
+                    <Recycle className="text-primary" /> Farming Practices
                   </CardTitle>
                 </CardHeader>
                 <CardContent>

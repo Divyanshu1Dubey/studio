@@ -5,7 +5,7 @@ import Image from "next/image";
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Our Products | AgriAssist',
+  title: 'Our Products | SS TechFarming',
   description: 'Explore our range of agricultural products including compost, mushroom spawn, seeds, and more.',
 };
 
@@ -26,14 +26,14 @@ export default function ProductsPage() {
           {products.map((product) => {
             const image = PlaceHolderImages.find(p => p.id === product.imageId);
             return (
-              <Card key={product.id} className="flex flex-col overflow-hidden transform hover:-translate-y-2 transition-transform duration-300 ease-in-out shadow-lg hover:shadow-xl">
+              <Card key={product.id} className="flex flex-col overflow-hidden transform hover:-translate-y-2 transition-transform duration-300 ease-in-out shadow-lg hover:shadow-xl group">
                 {image && (
-                   <div className="relative w-full h-56">
+                   <div className="relative w-full h-56 overflow-hidden">
                     <Image
                       src={image.imageUrl}
                       alt={product.name}
                       fill
-                      className="object-cover"
+                      className="object-cover group-hover:scale-105 transition-transform duration-500 ease-in-out"
                       data-ai-hint={image.imageHint}
                     />
                    </div>

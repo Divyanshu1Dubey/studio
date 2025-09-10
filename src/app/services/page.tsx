@@ -5,7 +5,7 @@ import Image from "next/image";
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Our Services | AgriAssist',
+  title: 'Our Services | SS TechFarming',
   description: 'Discover our expert services including machinery, consultancy, agri-tech solutions, and training programs.',
 };
 
@@ -41,8 +41,8 @@ export default function ServicesPage() {
                 )}
                 <div className="flex flex-col flex-grow p-6">
                   <div className="flex items-center gap-4">
-                    <div className="p-2 bg-accent/20 rounded-full flex-shrink-0">
-                        <service.icon className="h-8 w-8 text-accent" />
+                    <div className="p-2 bg-primary/20 rounded-full flex-shrink-0">
+                        <service.icon className="h-8 w-8 text-primary" />
                     </div>
                     <CardTitle className="text-2xl">{service.name}</CardTitle>
                   </div>
